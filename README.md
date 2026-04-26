@@ -1,1 +1,29 @@
-# daxrajani-
+# Hi, I'm Dax Rajani 👋
+
+**Embedded Firmware Engineer** | MEng ECE, Concordia University (2026)  
+2+ years professional experience · Open work permit · No sponsorship required · Based in Montreal, QC
+
+---
+
+## Featured Projects
+
+### 🔵 [Zephyr BLE Sensor Node](https://github.com/daxrajani/zephyr_ble_app)
+BLE 5 peripheral on nRF52840 built with Zephyr RTOS. Custom 128-bit GATT service with temperature, humidity, and configurable sample rate characteristics. Implements LE Secure Connections pairing, per-characteristic CCC notification tracking, NVS-backed settings persistence, Eddystone-URL beacon, and automatic re-advertising on disconnect via deferred work queue.
+
+### ⚙️ [Secure A/B OTA Bootloader](https://github.com/daxrajani/nrf52840-mcuboot-ble-ota)
+Production-grade OTA firmware update system on nRF52840 using MCUboot with swap-scratch A/B slots, ECDSA-P256 image signing, and BLE SMP delivery via nRF Connect mobile. Includes automatic rollback on boot failure, static partition pinning, and CI that builds and verifies signed binaries on every push.
+
+---
+
+## Core Skills
+
+**Embedded:** C · ARM Cortex-M · FreeRTOS · Zephyr RTOS · BLE 5.x · MCUboot · UART/SPI/I2C · Yocto Linux  
+**Tools:** nRF Connect SDK · west · imgtool · J-Link · GDB · Git  
+**ML/Data:** PyTorch · scikit-learn · Apache Spark · GCP
+
+---
+
+## Connect
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel)](https://portfolio-website-seven-xi-46.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/daxrajani)
