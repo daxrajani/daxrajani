@@ -13,6 +13,12 @@ BLE 5 peripheral on nRF52840 built with Zephyr RTOS. Custom 128-bit GATT service
 ### ⚙️ [Secure A/B OTA Bootloader](https://github.com/daxrajani/nrf52840-mcuboot-ble-ota)
 Production-grade OTA firmware update system on nRF52840 using MCUboot with swap-scratch A/B slots, ECDSA-P256 image signing, and BLE SMP delivery via nRF Connect mobile. Includes automatic rollback on boot failure, static partition pinning, and CI that builds and verifies signed binaries on every push.
 
+### 📶 [BLE RSSI Distance Classifier](https://github.com/daxrajani/ble-rssi-ml-classifier)
+On-device ML classifier that buckets a BLE device's distance (near/mid/far) from RSSI on an nRF52840 (Zephyr RTOS), no extra hardware. Trained an INT8-quantized dense NN, verified the hand-rolled on-device inference (no TFLite Micro) against an independent Python reimplementation, and ran a feature/architecture sweep plus a head-to-head comparison against Edge Impulse's AutoML pipeline on the same dataset.
+
+### 🩺 [Health Symptom Analyzer](https://github.com/daxrajani/health-symptom-analyzer)
+Symptom-based multi-class disease classification system with a calibrated soft-voting ensemble (KNN, Naive Bayes, Decision Tree, Random Forest, SVM, Logistic Regression, XGBoost), a confidence-based escalation policy, a Streamlit UI, a FastAPI service, and automated tests with CI validation.
+
 ---
 
 ## Core Skills
