@@ -16,6 +16,9 @@ Production-grade OTA firmware update system on nRF52840 using MCUboot with swap-
 ### 📶 [BLE RSSI Distance Classifier](https://github.com/daxrajani/ble-rssi-ml-classifier)
 On-device ML classifier that buckets a BLE device's distance (near/mid/far) from RSSI on an nRF52840 (Zephyr RTOS), no extra hardware. Trained an INT8-quantized dense NN, verified the hand-rolled on-device inference (no TFLite Micro) against an independent Python reimplementation, and ran a feature/architecture sweep plus a head-to-head comparison against Edge Impulse's AutoML pipeline on the same dataset.
 
+### 🕵️ [BLE Clock-Skew Fingerprinting](https://github.com/daxrajani/ble-clock-skew-fingerprinting)
+Passive BLE device re-identification via RF clock-skew analysis on an nRF52840. Tests whether crystal-oscillator timing drift - a side channel outside the Bluetooth spec's threat model - can defeat MAC address randomization's privacy protection. Fits each device's clock fingerprint from its advertising-interval sequence (accounting for BLE's mandatory random dither), then matches vanished/appeared MAC pairs by statistical confidence. Validated against synthetic ground-truth data before running on real captures.
+
 ### 🩺 [Health Symptom Analyzer](https://github.com/daxrajani/health-symptom-analyzer)
 Symptom-based multi-class disease classification system with a calibrated soft-voting ensemble (KNN, Naive Bayes, Decision Tree, Random Forest, SVM, Logistic Regression, XGBoost), a confidence-based escalation policy, a Streamlit UI, a FastAPI service, and automated tests with CI validation.
 
