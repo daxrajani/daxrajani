@@ -7,6 +7,9 @@
 
 ## Featured Projects
 
+### 🚗 [Zephyr CAN + Modbus Sensor ECU](https://github.com/daxrajani/zephyr-can-modbus-ecu)
+Zephyr RTOS sensor ECU that speaks CAN at 500 kbit/s (DBC-defined frames with E2E protection: rolling counter + CRC-8 SAE J1850), UDS diagnostics over ISO-TP (sessions, Read/Write DID, SecurityAccess, DTCs), and Modbus RTU with its own framer, all fronting one mutex-protected data model. Runs on native_sim over SocketCAN vcan0 and as an STM32F4 binary in Renode. 107 automated tests per commit in GitHub Actions (Ztest unit, pytest + python-can integration, Robot Framework on Renode).
+
 ### 🔵 [Zephyr BLE Sensor Node](https://github.com/daxrajani/zephyr_ble_app)
 BLE 5 peripheral on nRF52840 built with Zephyr RTOS. Custom 128-bit GATT service with temperature, humidity, and configurable sample rate characteristics. Implements LE Secure Connections pairing, per-characteristic CCC notification tracking, NVS-backed settings persistence, Eddystone-URL beacon, and automatic re-advertising on disconnect via deferred work queue.
 
@@ -26,8 +29,8 @@ Symptom-based multi-class disease classification system with a calibrated soft-v
 
 ## Core Skills
 
-**Embedded:** C · ARM Cortex-M · FreeRTOS · Zephyr RTOS · BLE 5.x · MCUboot · UART/SPI/I2C · Yocto Linux  
-**Tools:** nRF Connect SDK · west · imgtool · J-Link · GDB · Git  
+**Embedded:** C · ARM Cortex-M · FreeRTOS · Zephyr RTOS · CAN · UDS/ISO-TP · Modbus RTU · BLE 5.x · MCUboot · UART/SPI/I2C · Yocto Linux  
+**Tools:** nRF Connect SDK · west · imgtool · J-Link · GDB · Git · GitHub Actions · pytest · python-can · Renode  
 **ML/Data:** PyTorch · scikit-learn · Apache Spark · GCP
 
 ---
